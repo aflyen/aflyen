@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Are 👋
 
-<!--
-**aflyen/aflyen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work with Microsoft 365 architecture, automation and AI-assisted development with Azure and Modern Work as key parts of the landscape.
 
-Here are some ideas to get you started:
+My focus is on building practical and maintainable solutions where Microsoft 365, information architecture, automation, integrations and modern development practices meet.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+* 🔭 Working on Microsoft 365 solutions, automation and AI-assisted development workflows
+* 🌱 Exploring better ways to use GitHub Copilot, Codex and Claude Code in real delivery work
+* 💬 Ask me about Microsoft 365 architecture, automation, Azure integrations and practical use of AI in development
+
+## What I work with
+
+* Microsoft 365 architecture, governance and solution design
+* Modern Work and digital workplace solutions
+* Information architecture, migration and secure information handling
+* Automation and integrations across Microsoft 365 and Azure
+* Microsoft 365 agents, Copilot Studio and automation with Power Automate
+* AI-assisted development and enterprise app patterns
+
+## Tech and tools
+
+* Microsoft 365 / SharePoint / Teams
+* Azure / Azure Functions / App Services
+* Power Platform / Copilot Studio / Power Automate
+* C# / .NET
+* TypeScript / Node.js
+* PowerShell
+* GitHub Copilot / Codex / Claude Code
